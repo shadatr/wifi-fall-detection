@@ -1,0 +1,5 @@
+Model,Params,"F1, random split (%)","F1, unseen rooms (%)",Gap (points),"Sensitivity, unseen (%)","False alarms, unseen (%)"
+Random forest (handcrafted),—,86.11 ± 0.31,36.81 ± 0.10,49.30,55.4,75.5
+Compact 1D-CNN (ours),"68,610",95.16 ± 0.32,44.74 ± 4.58,50.42,49.8,58.6
+CNN-LSTM,"80,898",93.64 ± 1.21,40.04 ± 2.10,53.60,47.2,64.9
+Small Transformer,"89,986",95.18 ± 0.81,37.85 ± 1.65,57.33,42.5,65.3

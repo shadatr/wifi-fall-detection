@@ -1,0 +1,196 @@
+model,seed,stratum,bal,condition
+cnn,0,E21|HP,88.34,C1
+cnn,0,E22|ESP32,60.06,C1
+cnn,0,E23|HP,98.59,C1
+cnn,0,E24|HP,87.72,C1
+cnn,0,E25|HP,73.08,C1
+cnn,1,E21|HP,80.16,C1
+cnn,1,E22|ESP32,47.73,C1
+cnn,1,E23|HP,99.48,C1
+cnn,1,E24|HP,85.9,C1
+cnn,1,E25|HP,84.62,C1
+cnn,2,E21|HP,85.61,C1
+cnn,2,E22|ESP32,47.56,C1
+cnn,2,E23|HP,98.47,C1
+cnn,2,E24|HP,85.9,C1
+cnn,2,E25|HP,88.46,C1
+rf,0,E21|HP,51.2,C1
+rf,0,E22|ESP32,60.39,C1
+rf,0,E23|HP,81.0,C1
+rf,0,E24|HP,65.82,C1
+rf,0,E25|HP,69.23,C1
+rf,1,E21|HP,50.04,C1
+rf,1,E22|ESP32,65.26,C1
+rf,1,E23|HP,84.31,C1
+rf,1,E24|HP,68.39,C1
+rf,1,E25|HP,65.38,C1
+rf,2,E21|HP,48.87,C1
+rf,2,E22|ESP32,61.04,C1
+rf,2,E23|HP,83.6,C1
+rf,2,E24|HP,66.04,C1
+rf,2,E25|HP,65.38,C1
+cnn,0,E21|HP,69.72,C2
+cnn,0,E22|ESP32,28.29,C2
+cnn,0,E23|HP,65.85,C2
+cnn,0,E24|HP,70.83,C2
+cnn,0,E25|HP,24.62,C2
+cnn,1,E21|HP,65.17,C2
+cnn,1,E22|ESP32,28.02,C2
+cnn,1,E23|HP,68.19,C2
+cnn,1,E24|HP,69.99,C2
+cnn,1,E25|HP,21.54,C2
+cnn,2,E21|HP,63.62,C2
+cnn,2,E22|ESP32,25.79,C2
+cnn,2,E23|HP,62.65,C2
+cnn,2,E24|HP,58.79,C2
+cnn,2,E25|HP,16.92,C2
+rf,0,E21|HP,49.74,C2
+rf,0,E22|ESP32,42.09,C2
+rf,0,E23|HP,80.85,C2
+rf,0,E24|HP,62.11,C2
+rf,0,E25|HP,52.05,C2
+rf,1,E21|HP,50.28,C2
+rf,1,E22|ESP32,41.32,C2
+rf,1,E23|HP,81.13,C2
+rf,1,E24|HP,62.0,C2
+rf,1,E25|HP,55.12,C2
+rf,2,E21|HP,49.49,C2
+rf,2,E22|ESP32,40.01,C2
+rf,2,E23|HP,80.56,C2
+rf,2,E24|HP,62.11,C2
+rf,2,E25|HP,54.35,C2
+cnn,0,E21|HP,48.38,C3
+cnn,0,E22|ESP32,54.52,C3
+cnn,0,E23|HP,60.1,C3
+cnn,0,E24|HP,77.21,C3
+cnn,0,E25|HP,54.71,C3
+cnn,1,E21|HP,45.65,C3
+cnn,1,E22|ESP32,52.24,C3
+cnn,1,E23|HP,57.67,C3
+cnn,1,E24|HP,74.41,C3
+cnn,1,E25|HP,50.03,C3
+cnn,2,E21|HP,49.52,C3
+cnn,2,E22|ESP32,50.44,C3
+cnn,2,E23|HP,59.39,C3
+cnn,2,E24|HP,76.56,C3
+cnn,2,E25|HP,51.86,C3
+rf,0,E21|HP,51.87,C3
+rf,0,E22|ESP32,58.39,C3
+rf,0,E23|HP,75.8,C3
+rf,0,E24|HP,64.66,C3
+rf,0,E25|HP,70.77,C3
+rf,1,E21|HP,52.59,C3
+rf,1,E22|ESP32,57.29,C3
+rf,1,E23|HP,76.07,C3
+rf,1,E24|HP,64.91,C3
+rf,1,E25|HP,69.15,C3
+rf,2,E21|HP,52.97,C3
+rf,2,E22|ESP32,58.21,C3
+rf,2,E23|HP,74.91,C3
+rf,2,E24|HP,65.14,C3
+rf,2,E25|HP,68.46,C3
+cnn,0,E21|HP,52.65,E2 unseen rooms
+cnn,0,E22|ESP32,42.84,E2 unseen rooms
+cnn,0,E23|HP,50.39,E2 unseen rooms
+cnn,0,E24|HP,55.17,E2 unseen rooms
+cnn,0,E25|HP,57.81,E2 unseen rooms
+cnn,1,E21|HP,56.57,E2 unseen rooms
+cnn,1,E22|ESP32,50.0,E2 unseen rooms
+cnn,1,E23|HP,53.36,E2 unseen rooms
+cnn,1,E24|HP,58.77,E2 unseen rooms
+cnn,1,E25|HP,52.58,E2 unseen rooms
+cnn,2,E21|HP,50.15,E2 unseen rooms
+cnn,2,E22|ESP32,50.0,E2 unseen rooms
+cnn,2,E23|HP,46.0,E2 unseen rooms
+cnn,2,E24|HP,64.42,E2 unseen rooms
+cnn,2,E25|HP,51.42,E2 unseen rooms
+cnn_lstm,0,E21|HP,55.07,E2 unseen rooms
+cnn_lstm,0,E22|ESP32,44.21,E2 unseen rooms
+cnn_lstm,0,E23|HP,54.99,E2 unseen rooms
+cnn_lstm,0,E24|HP,54.82,E2 unseen rooms
+cnn_lstm,0,E25|HP,38.55,E2 unseen rooms
+cnn_lstm,1,E21|HP,56.67,E2 unseen rooms
+cnn_lstm,1,E22|ESP32,57.66,E2 unseen rooms
+cnn_lstm,1,E23|HP,45.72,E2 unseen rooms
+cnn_lstm,1,E24|HP,57.49,E2 unseen rooms
+cnn_lstm,1,E25|HP,44.25,E2 unseen rooms
+cnn_lstm,2,E21|HP,49.75,E2 unseen rooms
+cnn_lstm,2,E22|ESP32,51.43,E2 unseen rooms
+cnn_lstm,2,E23|HP,46.25,E2 unseen rooms
+cnn_lstm,2,E24|HP,49.63,E2 unseen rooms
+cnn_lstm,2,E25|HP,45.5,E2 unseen rooms
+rf,0,E21|HP,50.82,E2 unseen rooms
+rf,0,E22|ESP32,50.0,E2 unseen rooms
+rf,0,E23|HP,57.58,E2 unseen rooms
+rf,0,E24|HP,50.91,E2 unseen rooms
+rf,0,E25|HP,67.69,E2 unseen rooms
+rf,1,E21|HP,51.91,E2 unseen rooms
+rf,1,E22|ESP32,50.0,E2 unseen rooms
+rf,1,E23|HP,57.57,E2 unseen rooms
+rf,1,E24|HP,51.21,E2 unseen rooms
+rf,1,E25|HP,68.46,E2 unseen rooms
+rf,2,E21|HP,50.46,E2 unseen rooms
+rf,2,E22|ESP32,50.0,E2 unseen rooms
+rf,2,E23|HP,57.55,E2 unseen rooms
+rf,2,E24|HP,49.9,E2 unseen rooms
+rf,2,E25|HP,67.69,E2 unseen rooms
+transformer,0,E21|HP,48.02,E2 unseen rooms
+transformer,0,E22|ESP32,50.0,E2 unseen rooms
+transformer,0,E23|HP,46.8,E2 unseen rooms
+transformer,0,E24|HP,56.02,E2 unseen rooms
+transformer,0,E25|HP,54.03,E2 unseen rooms
+transformer,1,E21|HP,50.82,E2 unseen rooms
+transformer,1,E22|ESP32,50.0,E2 unseen rooms
+transformer,1,E23|HP,44.66,E2 unseen rooms
+transformer,1,E24|HP,53.62,E2 unseen rooms
+transformer,1,E25|HP,45.79,E2 unseen rooms
+transformer,2,E21|HP,53.84,E2 unseen rooms
+transformer,2,E22|ESP32,50.85,E2 unseen rooms
+transformer,2,E23|HP,44.75,E2 unseen rooms
+transformer,2,E24|HP,48.29,E2 unseen rooms
+transformer,2,E25|HP,70.21,E2 unseen rooms
+cnn,0,E21|HP,53.33,C4
+cnn,0,E22|ESP32,51.19,C4
+cnn,0,E23|HP,47.78,C4
+cnn,0,E24|HP,52.02,C4
+cnn,0,E25|HP,54.05,C4
+cnn,1,E21|HP,49.3,C4
+cnn,1,E22|ESP32,50.09,C4
+cnn,1,E23|HP,46.51,C4
+cnn,1,E24|HP,55.81,C4
+cnn,1,E25|HP,54.89,C4
+cnn,2,E21|HP,51.54,C4
+cnn,2,E22|ESP32,50.0,C4
+cnn,2,E23|HP,48.33,C4
+cnn,2,E24|HP,49.24,C4
+cnn,2,E25|HP,36.81,C4
+cnn,0,E21|HP,53.44,C5
+cnn,0,E22|ESP32,34.88,C5
+cnn,0,E23|HP,65.31,C5
+cnn,0,E24|HP,61.17,C5
+cnn,0,E25|HP,68.97,C5
+cnn,1,E21|HP,48.35,C5
+cnn,1,E22|ESP32,36.83,C5
+cnn,1,E23|HP,61.28,C5
+cnn,1,E24|HP,61.81,C5
+cnn,1,E25|HP,79.37,C5
+cnn,2,E21|HP,56.54,C5
+cnn,2,E22|ESP32,32.16,C5
+cnn,2,E23|HP,63.03,C5
+cnn,2,E24|HP,58.54,C5
+cnn,2,E25|HP,66.73,C5
+cnn,0,E21|HP,51.1,C6
+cnn,0,E22|ESP32,53.98,C6
+cnn,0,E23|HP,64.24,C6
+cnn,0,E24|HP,52.93,C6
+cnn,0,E25|HP,76.61,C6
+cnn,1,E21|HP,53.8,C6
+cnn,1,E22|ESP32,52.52,C6
+cnn,1,E23|HP,60.38,C6
+cnn,1,E24|HP,50.39,C6
+cnn,1,E25|HP,76.52,C6
+cnn,2,E21|HP,51.55,C6
+cnn,2,E22|ESP32,54.89,C6
+cnn,2,E23|HP,65.88,C6
+cnn,2,E24|HP,54.42,C6
+cnn,2,E25|HP,76.83,C6

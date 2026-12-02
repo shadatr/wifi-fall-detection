@@ -1,0 +1,13 @@
+split,model,params,accuracy (%),macro-F1 (%),sensitivity (%),false alarms (%),train time (s)
+test,Random forest (handcrafted),—,86.40 ± 0.30,86.11 ± 0.31,88.35 ± 0.37,14.93 ± 0.29,10
+test,Compact 1D-CNN (ours),"68,610",95.29 ± 0.30,95.16 ± 0.32,96.98 ± 1.13,5.87 ± 0.34,213
+test,CNN-LSTM,"80,898",93.80 ± 1.20,93.64 ± 1.21,95.76 ± 0.75,7.55 ± 1.89,80
+test,Small Transformer,"89,986",95.32 ± 0.81,95.18 ± 0.81,95.60 ± 1.12,4.87 ± 2.04,183
+test_easy,Random forest (handcrafted),—,88.93 ± 0.17,88.63 ± 0.16,92.08 ± 0.16,13.14 ± 0.38,10
+test_easy,Compact 1D-CNN (ours),"68,610",97.92 ± 0.33,97.84 ± 0.34,98.71 ± 0.64,2.59 ± 0.28,213
+test_easy,CNN-LSTM,"80,898",96.90 ± 0.93,96.78 ± 0.97,97.33 ± 1.57,3.38 ± 0.52,80
+test_easy,Small Transformer,"89,986",98.00 ± 0.41,97.91 ± 0.43,98.07 ± 0.83,2.05 ± 0.82,183
+test_medium,Random forest (handcrafted),—,70.59 ± 5.88,68.65 ± 7.18,44.44 ± 11.11,0.00 ± 0.00,10
+test_medium,Compact 1D-CNN (ours),"68,610",78.43 ± 3.40,77.84 ± 3.69,59.26 ± 6.42,0.00 ± 0.00,213
+test_medium,CNN-LSTM,"80,898",68.63 ± 6.79,68.52 ± 6.82,66.67 ± 11.11,29.17 ± 7.22,80
+test_medium,Small Transformer,"89,986",76.47 ± 11.76,76.05 ± 12.31,62.96 ± 16.97,8.33 ± 7.22,183

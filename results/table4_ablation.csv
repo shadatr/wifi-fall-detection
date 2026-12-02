@@ -1,0 +1,7 @@
+Config,Setting,Tested on,Input (T x F),Params,Test clips,F1 (%),Sensitivity (%),False alarms (%)
+A,"100 Hz, 4 links",test,500x232,"68,610",1005,95.19 ± 0.53,96.8,5.7
+B,"50 Hz, 4 links (E1)",test,250x232,"68,610",1005,95.20 ± 0.96,97.4,6.1
+C,"50 Hz, 1 link",test,250x58,"40,770",1005,92.50 ± 0.67,95.6,9.3
+D,"HP-trained, 1 link",ESP32 (all clips),250x58,"40,770",494,33.43 ± 2.21,3.4,3.1
+D,"HP-trained, 1 link",HP test,250x58,"40,770",932,93.87 ± 0.69,96.1,7.3
+E,"ESP32-only, 1 link",ESP32 test,250x58,"40,770",75,65.51 ± 7.98,65.9,32.3

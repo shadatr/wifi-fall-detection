@@ -1,0 +1,9 @@
+# Local experiment cache and checkpoints (~2.2 GB)
+work/
+
+# OS / Office / Python artifacts
+.DS_Store
+~$*.docx
+__pycache__/
+*.py[cod]
+.venv/

@@ -1,0 +1,14 @@
+condition,model,mean,std
+C1,cnn,80.78,1.06
+C1,rf,65.73,0.86
+C2,cnn,49.33,3.33
+C2,rf,57.55,0.37
+C3,cnn,57.51,1.49
+C3,rf,64.08,0.19
+C4,cnn,50.06,2.5
+C5,cnn,56.56,1.08
+C6,cnn,59.74,1.0
+E2 unseen rooms,cnn,52.81,1.29
+E2 unseen rooms,cnn_lstm,50.13,1.99
+E2 unseen rooms,rf,55.45,0.36
+E2 unseen rooms,transformer,51.18,2.31
